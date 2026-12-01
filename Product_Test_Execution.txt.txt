@@ -1,0 +1,88 @@
+# PRODUCT MODULE TEST EXECUTION
+
+**Project:** E-Commerce Web Application
+
+**Module:** Product Listing
+
+## Test Case ID: TC_PRODUCT_001
+
+**Test Scenario:** Verify product listing page.
+
+**Test Steps:**
+1. Login to SauceDemo application.
+2. Navigate to Products page.
+3. Observe the displayed products.
+
+**Expected Result:**
+1. All products should be displayed.
+2. Product names should be visible.
+3. Product images should be visible.
+4. Product prices should be visible.
+5. Add to Cart buttons should be available.
+6. Sort dropdown should be displayed.
+
+**Actual Result:**
+1. Total 6 products were displayed.
+2. All product names were visible.
+3. All product images were visible.
+4. All product prices were visible.
+5. Add to Cart buttons were available.
+6. Sort dropdown was displayed.
+
+**Status:** PASS
+
+**Remarks:** Product listing page displayed all expected elements correctly.
+---
+
+## Test Case ID: TC_CART_001
+
+**Test Scenario:** Verify Add to Cart functionality.
+
+**Test Steps:**
+1. Login to the application.
+2. Navigate to Products page.
+3. Select Sauce Labs Backpack.
+4. Click Add to Cart.
+5. Click Cart icon.
+6. Verify product details.
+
+**Expected Result:**
+- Selected product should be added to cart.
+- Cart badge should display quantity 1.
+- Product name and price should be displayed.
+- Quantity should be 1.
+- Remove button should be available.
+
+**Actual Result:**
+- Sauce Labs Backpack was added successfully.
+- Cart badge displayed 1.
+- Product name and price were visible.
+- Quantity was displayed as 1.
+- Remove button was available.
+
+**Status:** PASS
+
+**Remarks:** Add to Cart functionality works correctly.
+---
+
+## Test Case ID: TC_CART_002
+
+**Test Scenario:** Verify Remove from Cart functionality.
+
+**Test Steps:**
+1. Open the Cart page.
+2. Select the Remove button for Sauce Labs Backpack.
+3. Observe the cart contents.
+4. Verify the cart badge.
+
+**Expected Result:**
+- Selected product should be removed from the cart.
+- Cart badge should disappear when the cart is empty.
+
+**Actual Result:**
+- Product was successfully removed.
+- Cart badge disappeared.
+
+**Status:** PASS
+
+**Remarks:** Remove from Cart functionality works correctly.

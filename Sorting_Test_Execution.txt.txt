@@ -1,0 +1,38 @@
+# PRODUCT SORTING TEST EXECUTION
+
+## Test Case ID: TC_SORT_001
+
+**Test Scenario:** Verify sorting products by price low to high.
+
+**Test Steps:**
+1. Login to the application.
+2. Navigate to Products page.
+3. Select Price (low to high) from the sorting dropdown.
+4. Verify product prices.
+
+**Expected Result:**
+Products should be displayed from lowest price to highest price.
+
+**Actual Result:**
+Products were displayed in ascending price order.
+
+**Status:** PASS
+
+---
+
+## Test Case ID: TC_SORT_002
+
+**Test Scenario:** Verify sorting products by price high to low.
+
+**Test Steps:**
+1. Navigate to Products page.
+2. Select Price (high to low) from the sorting dropdown.
+3. Verify product prices.
+
+**Expected Result:**
+Products should be displayed from highest price to lowest price.
+
+**Actual Result:**
+Products were displayed in descending price order.
+
+**Status:** PASS

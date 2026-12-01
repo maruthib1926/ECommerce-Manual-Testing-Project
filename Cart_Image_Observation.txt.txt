@@ -1,0 +1,21 @@
+# CART IMAGE OBSERVATION
+
+**Project:** E-Commerce Web Application
+
+**Module:** Shopping Cart
+
+**Observation ID:** OBS_CART_001
+
+**Test Scenario:** Verify product image in shopping cart.
+
+**Expected Result:** Product image should be displayed in the shopping cart.
+
+**Actual Result:** Product name is displayed, but the product image is not displayed.
+
+**Products Page Result:** Product image is visible.
+
+**Cart Page Result:** Only product name is visible.
+
+**Status:** Pending Requirement Verification
+
+**Remarks:** Further verification is required to confirm whether this behaviour is a defect or intended application design.

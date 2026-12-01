@@ -1,0 +1,56 @@
+# FINAL TEST SUMMARY REPORT
+
+**Project Name:** E-Commerce Web Application
+
+**Application Name:** SauceDemo
+
+**Testing Type:** Manual Testing
+
+**Testing Approach:** Black Box Testing
+
+**Test Environment:**
+- Operating System: Windows
+- Browser: Google Chrome
+
+## 1. Testing Modules
+
+1. Login Module
+2. Product Listing Module
+3. Shopping Cart Module
+4. Checkout Module
+5. Product Sorting Module
+6. Logout Module
+
+## 2. Testing Activities Performed
+
+- Test Scenario Preparation
+- Test Case Design
+- Positive Testing
+- Negative Testing
+- Functional Testing
+- Validation Testing
+- Regression Testing
+- Test Execution
+- Observation Recording
+
+## 3. Test Execution Summary
+
+The application was tested across login, product listing, cart, checkout, sorting and logout functionalities.
+
+The executed test cases passed based on their expected results.
+
+## 4. Observations
+
+Product image was not displayed on the Cart page, although it was visible on the Products page.
+
+This observation requires requirement verification before classifying it as a defect.
+
+## 5. Overall Result
+
+The tested application functionalities worked as expected during the test execution.
+
+**Project Status:** Testing Completed
+
+**Prepared By:** Maruthi B
+
+**Role:** Manual Tester

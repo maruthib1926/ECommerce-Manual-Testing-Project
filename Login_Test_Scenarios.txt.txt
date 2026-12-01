@@ -1,0 +1,20 @@
+# LOGIN TEST SCENARIOS
+
+**Project:** E-Commerce Web Application
+
+**Module:** Login
+
+**Test Scenarios:**
+
+| Scenario ID | Test Scenario |
+|---|---|
+| TS_LOGIN_01 | Verify login with valid username and password |
+| TS_LOGIN_02 | Verify login with invalid username and password |
+| TS_LOGIN_03 | Verify login with empty username |
+| TS_LOGIN_04 | Verify login with empty password |
+| TS_LOGIN_05 | Verify login with both fields empty |
+| TS_LOGIN_06 | Verify password field is masked |
+| TS_LOGIN_07 | Verify error message for locked user |
+| TS_LOGIN_08 | Verify login button functionality |
+
+**Status:** Scenarios Prepared

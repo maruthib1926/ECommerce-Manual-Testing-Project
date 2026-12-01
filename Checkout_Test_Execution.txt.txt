@@ -1,0 +1,106 @@
+# CHECKOUT MODULE TEST EXECUTION
+
+## Test Case ID: TC_CHECKOUT_001
+
+**Test Scenario:** Verify checkout form validation with empty fields.
+
+**Test Steps:**
+1. Add a product to the cart.
+2. Open the Cart page.
+3. Click Checkout.
+4. Leave all information fields empty.
+5. Click Continue.
+
+**Expected Result:**
+The application should display an appropriate validation message for the required First Name field.
+
+**Actual Result:**
+The application displayed "First Name is required".
+
+**Status:** PASS
+
+**Remarks:** Checkout form correctly validates the First Name field.
+---
+
+## Test Case ID: TC_CHECKOUT_002
+
+**Test Scenario:** Verify checkout form validation with empty Last Name.
+
+**Test Steps:**
+1. Enter First Name as Maruthi.
+2. Leave Last Name empty.
+3. Enter Zip/Postal Code as 577001.
+4. Click Continue.
+
+**Expected Result:**
+The application should display "Last Name is required".
+
+**Actual Result:**
+The application displayed "Last Name is required".
+
+**Status:** PASS
+
+**Remarks:** Application correctly validates the Last Name field.
+---
+
+## Test Case ID: TC_CHECKOUT_003
+
+**Test Scenario:** Verify checkout form validation with empty Postal Code.
+
+**Test Steps:**
+1. Enter First Name as Maruthi.
+2. Enter Last Name as B.
+3. Leave Postal Code empty.
+4. Click Continue.
+
+**Expected Result:**
+The application should display "Postal Code is required".
+
+**Actual Result:**
+The application displayed "Postal Code is required".
+
+**Status:** PASS
+
+**Remarks:** Application correctly validates the Postal Code field.
+---
+
+## Test Case ID: TC_CHECKOUT_004
+
+**Test Scenario:** Verify checkout order overview page.
+
+**Test Steps:**
+1. Enter valid checkout information.
+2. Click Continue.
+3. Verify the Order Overview page.
+4. Check product details, payment, shipping, subtotal, tax and total amount.
+
+**Expected Result:**
+The Order Overview page should display correct product and order details with the Finish button.
+
+**Actual Result:**
+The Order Overview page displayed the product name, price, payment information, shipping information, item total, tax, total amount and Finish button.
+
+**Status:** PASS
+
+**Remarks:** Order Overview page displayed all expected information.
+---
+
+## Test Case ID: TC_CHECKOUT_005
+
+**Test Scenario:** Verify successful order placement.
+
+**Test Steps:**
+1. Complete checkout information.
+2. Navigate to Order Overview.
+3. Click Finish.
+4. Verify order confirmation message.
+
+**Expected Result:**
+The application should successfully place the order and display an order confirmation message.
+
+**Actual Result:**
+The application displayed "Thank you for your order!"
+
+**Status:** PASS
+
+**Remarks:** Order placement functionality works correctly.

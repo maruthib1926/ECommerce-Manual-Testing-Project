@@ -1,0 +1,163 @@
+# LOGIN TEST EXECUTION
+
+**Test Case ID:** TC_LOGIN_001
+
+**Test Scenario:** Verify login with invalid username and password.
+
+**Test Steps:**
+1. Open SauceDemo application.
+2. Enter invalid username.
+3. Enter invalid password.
+4. Click Login button.
+
+**Test Data:**
+- Username: wrong_user
+- Password: wrong_password
+
+**Expected Result:**
+The application should display an appropriate error message and prevent login.
+
+**Actual Result:**
+The application displayed an error message: "Username and password do not match any user in this service."
+
+**Status:** PASS
+
+**Remarks:** Invalid login was successfully prevented.
+---
+
+## Test Case ID: TC_LOGIN_003
+
+**Test Scenario:** Verify login with empty password.
+
+**Test Steps:**
+1. Open SauceDemo application.
+2. Enter valid username.
+3. Leave password field empty.
+4. Click Login button.
+
+**Test Data:**
+- Username: standard_user
+- Password: Empty
+
+**Expected Result:**
+The application should display "Password is required".
+
+**Actual Result:**
+The application displayed "Password is required".
+
+**Status:** PASS
+
+**Remarks:** Application correctly validates the empty password field.
+---
+
+## Test Case ID: TC_LOGIN_004
+
+**Test Scenario:** Verify login with both username and password empty.
+
+**Test Steps:**
+1. Open SauceDemo application.
+2. Leave username field empty.
+3. Leave password field empty.
+4. Click Login button.
+
+**Expected Result:**
+The application should display "Username is required".
+
+**Actual Result:**
+The application displayed "Username is required".
+
+**Status:** PASS
+
+**Remarks:** Application correctly validates the username field first.
+---
+
+## Test Case ID: TC_LOGIN_005
+
+**Test Scenario:** Verify password field masking.
+
+**Test Steps:**
+1. Open SauceDemo application.
+2. Enter valid username.
+3. Enter password.
+4. Observe the password field.
+
+**Expected Result:**
+Password should be displayed in masked format.
+
+**Actual Result:**
+Password was displayed in dots instead of plain text.
+
+**Status:** PASS
+---
+
+## Test Case ID: TC_LOGIN_006
+
+**Test Scenario:** Verify login with locked user credentials.
+
+**Test Steps:**
+1. Open SauceDemo application.
+2. Enter locked user credentials.
+3. Click Login button.
+
+**Test Data:**
+- Username: locked_out_user
+- Password: secret_sauce
+
+**Expected Result:**
+The application should prevent login and display a locked user error message.
+
+**Actual Result:**
+The application displayed "Sorry, this user has been locked out."
+
+**Status:** PASS
+
+**Remarks:** Application correctly prevents locked users from logging in.
+
+**Remarks:** Password masking functionality works correctly.
+---
+
+## Test Case ID: TC_LOGIN_007
+
+**Test Scenario:** Verify login with valid username and password.
+
+**Test Steps:**
+1. Open SauceDemo application.
+2. Enter valid username.
+3. Enter valid password.
+4. Click Login button.
+
+**Test Data:**
+- Username: standard_user
+- Password: secret_sauce
+
+**Expected Result:**
+User should successfully login and navigate to the Products page.
+
+**Actual Result:**
+User successfully logged in and navigated to the Products page.
+
+**Status:** PASS
+
+**Remarks:** Valid login functionality works correctly.
+---
+
+## Test Case ID: TC_LOGIN_008
+
+**Test Scenario:** Verify Logout functionality.
+
+**Test Steps:**
+1. Login to SauceDemo application.
+2. Navigate to Products page.
+3. Open the navigation menu.
+4. Click Logout.
+5. Verify the application redirects to Login page.
+
+**Expected Result:**
+The user should be logged out successfully and redirected to the Login page.
+
+**Actual Result:**
+The application successfully logged out the user and redirected to the Login page.
+
+**Status:** PASS
+
+**Remarks:** Logout functionality works correctly.

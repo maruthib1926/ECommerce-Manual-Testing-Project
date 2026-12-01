@@ -1,0 +1,38 @@
+# TEST PLAN
+
+**Project Name:** E-Commerce Web Application
+
+**Application Name:** SauceDemo
+
+**Testing Type:** Manual Testing
+
+**Testing Approach:** Black Box Testing
+
+**Testing Objective:**
+
+To verify that the E-Commerce application works correctly and meets the expected requirements.
+
+**Scope of Testing:**
+1. Login Functionality
+2. Product Listing
+3. Product Details
+4. Add to Cart
+5. Shopping Cart
+6. Checkout Process
+7. Logout Functionality
+
+**Testing Environment:**
+- Operating System: Windows
+- Browser: Google Chrome
+- Testing Method: Manual Testing
+
+**Testing Activities:**
+- Test Scenario Preparation
+- Test Case Design
+- Test Execution
+- Defect Identification
+- Defect Reporting
+- Regression Testing
+- Test Summary Preparation
+
+**Project Status:** In Progress

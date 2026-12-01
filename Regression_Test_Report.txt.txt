@@ -1,0 +1,27 @@
+# REGRESSION TEST REPORT
+
+**Project:** E-Commerce Web Application
+
+**Application:** SauceDemo
+
+## Regression Test Results
+
+### TC_REG_001 – Login Functionality
+**Expected Result:** User should successfully login.
+**Actual Result:** User successfully navigated to Products page.
+**Status:** PASS
+
+### TC_REG_002 – Add to Cart Functionality
+**Expected Result:** Selected product should be added to cart.
+**Actual Result:** Product name was displayed in the cart.
+**Status:** PASS
+
+### TC_REG_003 – Cart Quantity Verification
+**Expected Result:** Cart quantity and cart badge should display 1.
+**Actual Result:** Quantity and cart badge displayed 1.
+**Status:** PASS
+
+### Observation
+Product image was not displayed on the Cart page, although it was visible on the Products page. This observation is pending requirement verification.
+
+**Overall Status:** Regression Testing Completed
